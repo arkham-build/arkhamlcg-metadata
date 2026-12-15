@@ -259,5 +259,12 @@
         "question": "If [Carolyn](/card/60251) plays [Psychoanalysis](/card/60264), and another investigator heals horror, does her ability trigger? The cards read like it's the other investigator who's doing the healing, but it seems odd for a horror-healing card printed alongside Carolyn to not trigger her ability.",
         "ruling": "No, for Psychoanalysis level 0, the chosen investigator is the one that heals from its effect, which would not trigger Carolyn's ability (unless she chooses herself, of course).",
         "type": "rules-form"
+    },
+    {
+        "card_codes": ["73053b", "01021", "01521", "09034"],
+        "date": "2026-12-11",
+        "question": "The ability on [Dimensional Shambler](/card/73053b) says: \"Forced - When you deal 1 or more damage to Dimensional Shambler: Remove 1 facedown card attached to it from the game. Then, heal 2 damage from Dimensional Shambler.\" When does this condition trigger? When damage is assigned, or is placed on the card? If the condition were to trigger the moment damage is assigned to a card, then in the case when an enemy with full health takes its first instance of damage, healing would not occur, only the card would be removed.",
+        "ruling": "The Dimensional Shambler's ability has the same timing as [Guard Dog](/card/01021): When damage is assigned to the Shambler, it removes an attached card from the game and heals, then the dealt damage is placed on it.",
+        "type": "rules-form"
     }
 ]

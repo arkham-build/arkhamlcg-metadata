@@ -3132,6 +3132,9 @@
             },
             {
                 "code": "afflicted"
+            },
+            {
+                "code": "infected"
             }
         ],
         "name": "Blood Money"

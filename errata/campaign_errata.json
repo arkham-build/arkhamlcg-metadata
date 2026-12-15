@@ -242,5 +242,19 @@
         "cycles": ["tdc"],
         "ruling": "The \"In the Deep End\" achievement should read: \"...after every eligible location has been fully flooded.\"",
         "type": "campaign_errata"
+    },
+    {
+        "citation": "grimoire-1.2",
+        "cycles": ["small_campaign_expansions"],
+        "ruling": "On page 21, <b>Blood Money, Setup</b>: When gathering encounter sets for this scenario, also gather the <i>Infected</i> encounter set.",
+        "scenario_codes": ["blood_money"],
+        "type": "campaign_errata"
+    },
+    {
+        "citation": "grimoire-1.2",
+        "cycles": ["small_campaign_expansions"],
+        "ruling": "On page 25, <b>Blood Money, Codex A</b>: The final line of this codex should read \"...any investigator may trigger any of these codices again.\"",
+        "scenario_codes": ["blood_money"],
+        "type": "campaign_errata"
     }
 ]

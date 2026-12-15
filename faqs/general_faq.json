@@ -829,9 +829,9 @@
     },
     {
         "card_codes": ["60451", "60453"],
-        "citation": "grimoire-1.1",
+        "citation": "grimoire-1.2",
         "question": "Can [Marie Lambeau](/card/60451) <small>(<i data-icon='mar'></i> 1)</small> heal or be healed by another investigator while [Called to Guinée](/card/60453) <small>(<i data-icon='mar'></i> 3)</small>?",
-        "ruling": "While Called to Guinée is in Marie's threat area, no ability or effect she controls can heal damage from any card. However, this does not prevent another investigator, or a scenario effect, from healing her or a card she controls.",
+        "ruling": "While Called to Guinée is in Marie's threat area, no ability or effect she triggers can heal damage from any card. However, this does not prevent another investigator, or a scenario effect, from healing her or a card she controls.",
         "type": "faq"
     },
     {

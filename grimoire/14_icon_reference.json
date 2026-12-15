@@ -1,10 +1,10 @@
 [
     {
-        "citation": "grimoire-1.0",
+        "citation": "grimoire-1.2",
         "id": "14.001",
         "position": 1,
         "section": "icon_reference",
-        "text": "This section lists each campaign along with their associated icon so players can tell, at a glance, what campaign a particular card is from.\n- <i data-icon='core_2026'></i> AHC100 Core Set (Brethren of Ash)",
+        "text": "This section lists each campaign along with their associated icon so players can tell, at a glance, what campaign a particular card is from.\n- <i data-icon='core_2026'></i> AHC100 Core Set (Brethren of Ash)\n- <i data-icon='cob'></i> AHC106 Children of Blood",
         "title": "Campaign Product Icons"
     },
     {
@@ -32,11 +32,11 @@
         "title": "Investigator Expansion Product Icons"
     },
     {
-        "citation": "grimoire-1.0",
+        "citation": "grimoire-1.2",
         "id": "14.005",
         "position": 5,
         "section": "icon_reference",
-        "text": "This section lists each scenario pack along with its associated icon so players can tell, at a glance, which product a particular card is from.",
+        "text": "This section lists each scenario pack along with its associated icon so players can tell, at a glance, which product a particular card is from.\n- <i data-icon='traces_to_nowhere_pack'></i> AHC107 Traces to Nowhere",
         "title": "Scenario Pack Icons"
     }
 ]

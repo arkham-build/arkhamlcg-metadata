@@ -725,5 +725,35 @@
         "citation": "grimoire-1.1",
         "ruling": "This card's keyword line should read \"If there are no supplies on Hunter's Instinct, discard it.\"",
         "type": "card_errata"
+    },
+    {
+        "card_codes": ["12001"],
+        "citation": "grimoire-1.2",
+        "ruling": "This card's [elder_sign] ability should read: \"+1. You may deal 1 damage to an enemy at your location.\"",
+        "type": "card_errata"
+    },
+    {
+        "card_codes": ["60565"],
+        "citation": "grimoire-1.2",
+        "ruling": "This card's [reaction] ability should be <b>Forced</b>.",
+        "type": "card_errata"
+    },
+    {
+        "card_codes": ["13051"],
+        "citation": "grimoire-1.2",
+        "ruling": "This card's [action] ability should read \"...<b>Fight</b> ([combat]). You attack Zburamoarte...\"",
+        "type": "card_errata"
+    },
+    {
+        "card_codes": ["13093a"],
+        "citation": "grimoire-1.2",
+        "ruling": "This card's constant ability should read \"...After this test resolves, flip the Chosen of Zburamoarte asset to its <i>(Compelled to Feed)</i> side and seal this token on its owner.\"",
+        "type": "card_errata"
+    },
+    {
+        "card_codes": ["13093b"],
+        "citation": "grimoire-1.2",
+        "ruling": "This card's constant ability should read \"...After this test resolves, seal this token on the owner of Chosen of Zburamoarte.\"\n\nThis card's [fast] ability should read \"[fast] Exhaust this card and release 1 [blood] token sealed on you: Deal 1 damage to an enemy at your location and heal 1 damage. If no [blood] tokens are sealed on you, flip this card.\"",
+        "type": "card_errata"
     }
 ]
